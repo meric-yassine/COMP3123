@@ -1,0 +1,143 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #e6f4ea, #ffffff);
+  padding: 40px 20px;
+  box-sizing: border-box;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+.form-wrapper {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 32px 36px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid #d9eadf;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-wrapper:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #2e8b57;
+  letter-spacing: 0.5px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+label {
+  font-weight: 500;
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+input,
+select {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #b8cbb8;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #2e8b57;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(46, 139, 87, 0.2);
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.checkbox input {
+  width: 18px;
+  height: 18px;
+  accent-color: #2e8b57;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+button {
+  flex: 1;
+  padding: 10px 0;
+  background-color: #2e8b57;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: #267047;
+  transform: translateY(-1px);
+}
+
+button.secondary {
+  background-color: #e8f3eb;
+  color: #2e8b57;
+}
+
+button.secondary:hover {
+  background-color: #d5e8da;
+}
+
+.output {
+  margin-top: 24px;
+  padding: 16px 20px;
+  border-radius: 8px;
+  border: 1px solid #cddccd;
+  background-color: #f4faf5;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.output h3 {
+  color: #2e8b57;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
